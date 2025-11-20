@@ -1,0 +1,2 @@
+str1 = input("введите строку :")#запрос строки 
+print("".join(word[::-1] for word in str1.split()))# join обьединяет обратно через "" , word[::-1] переворачивает слово , for word in str1.split() разбивает строку на слова 
